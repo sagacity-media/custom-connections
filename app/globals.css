@@ -1,3 +1,9 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+body.embed {
+  background: transparent !important;
+  padding: 0 !important;
+  max-width: none !important;
+}

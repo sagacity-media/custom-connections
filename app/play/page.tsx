@@ -89,18 +89,20 @@ export default function Page() {
           by {gameOptions.author.toUpperCase()}
         </h2>
 
-        <p className="text-stone-500">
-          <Link
-            href={`/new?options=${params.get("options")}`}
-            className="underline"
-          >
-            remix this game
-          </Link>{" "}
-          or{" "}
-          <Link href="/new" className="underline">
-            create your own
-          </Link>
-        </p>
+        {params.get("embed") !== "true" && (
+          <p className="text-stone-500">
+            <Link
+              href={`/new?options=${params.get("options")}`}
+              className="underline"
+            >
+              remix this game
+            </Link>{" "}
+            or{" "}
+            <Link href="/new" className="underline">
+              create your own
+            </Link>
+          </p>
+        )}
       </div>
 
       <div className="flex flex-col gap-2 sm:gap-4">
